@@ -155,13 +155,22 @@ importers:
         version: 0.4.2(@typescript-eslint/utils@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-vue:
         specifier: ^10.13.0
+<<<<<<< HEAD
         version: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.7.0)))
+=======
+        version: 10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(jiti@2.7.0)))
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       eslint-webpack-plugin:
         specifier: ^6.0.0
         version: 6.0.0(eslint@10.16.0(jiti@2.7.0))(webpack@5.113.0)
       globals:
+<<<<<<< HEAD
         specifier: ^17.14.0
         version: 17.14.0
+=======
+        specifier: ^17.15.0
+        version: 17.15.0
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       html-inline-css-loader:
         specifier: ^0.2.1
         version: 0.2.1
@@ -259,8 +268,13 @@ importers:
         specifier: ^32.1.0
         version: 32.1.0(vue@3.5.46(typescript@6.0.3))(webpack@5.113.0)
       vue-eslint-parser:
+<<<<<<< HEAD
         specifier: ^10.5.0
         version: 10.5.0(eslint@10.16.0(jiti@2.7.0))
+=======
+        specifier: ^10.5.1
+        version: 10.5.1(eslint@10.16.0(jiti@2.7.0))
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       vue-loader:
         specifier: ^17.4.2
         version: 17.4.2(@vue/compiler-sfc@3.5.46)(vue@3.5.46(typescript@6.0.3))(webpack@5.113.0)
@@ -2055,8 +2069,13 @@ packages:
     resolution: {integrity: sha512-b6suED+5/3rTpUBdG1gupIl8MPFCAMA0QXwmljLhvCUKcUvdE4gWky9zpuGCcXHOsz4J9wPGNWq6OKpmIzz3hQ==}
     hasBin: true
 
+<<<<<<< HEAD
   flatted@3.5.0:
     resolution: {integrity: sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw==}
+=======
+  flatted@3.5.1:
+    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   focus-trap@7.6.5:
     resolution: {integrity: sha512-7Ke1jyybbbPZyZXFxEftUtxFGLMpE2n6A+z//m4CRDlj0hW+o3iYSmh8nFlYMurOiJVDmJRilUQtJr08KfIxlg==}
@@ -2145,8 +2164,13 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
+<<<<<<< HEAD
   globals@17.14.0:
     resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+=======
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -4052,8 +4076,13 @@ packages:
       '@vue/composition-api':
         optional: true
 
+<<<<<<< HEAD
   vue-eslint-parser@10.5.0:
     resolution: {integrity: sha512-syQU9ypsx0i1DP1N++EjRjQAddUaSg5lifLXFP7OelF3jye96Utw/t/95wLTFrLQqFrQglAwiuUVNCbg+wRSqw==}
+=======
+  vue-eslint-parser@10.5.1:
+    resolution: {integrity: sha512-+6J6+BESWcaJTaYFT5lT8a+PGlhGxlAqWflxz2pkitiZqH6gPd+WmpSjM2gRe86r/EZ841yxOjHbdtvO7exRlw==}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -6018,7 +6047,11 @@ snapshots:
     optionalDependencies:
       '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
 
+<<<<<<< HEAD
   eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.7.0))):
+=======
+  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.16.0(jiti@2.7.0))):
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.7.0))
       eslint: 10.16.0(jiti@2.7.0)
@@ -6026,7 +6059,11 @@ snapshots:
       nth-check: 2.1.1
       postcss-selector-parser: 7.2.1
       semver: 7.8.6
+<<<<<<< HEAD
       vue-eslint-parser: 10.5.0(eslint@10.16.0(jiti@2.7.0))
+=======
+      vue-eslint-parser: 10.5.1(eslint@10.16.0(jiti@2.7.0))
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       xml-name-validator: 5.0.0
     optionalDependencies:
       '@typescript-eslint/parser': 8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
@@ -6179,14 +6216,22 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
+<<<<<<< HEAD
       flatted: 3.5.0
+=======
+      flatted: 3.5.1
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       hookified: 1.15.1
 
   flat-util@1.1.11: {}
 
   flat@5.0.2: {}
 
+<<<<<<< HEAD
   flatted@3.5.0: {}
+=======
+  flatted@3.5.1: {}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   focus-trap@7.6.5:
     dependencies:
@@ -6289,7 +6334,11 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
+<<<<<<< HEAD
   globals@17.14.0: {}
+=======
+  globals@17.15.0: {}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   globalthis@1.0.4:
     dependencies:
@@ -8322,7 +8371,11 @@ snapshots:
     dependencies:
       vue: 3.5.46(typescript@6.0.3)
 
+<<<<<<< HEAD
   vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.7.0)):
+=======
+  vue-eslint-parser@10.5.1(eslint@10.16.0(jiti@2.7.0)):
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     dependencies:
       debug: 4.4.3
       eslint: 10.16.0(jiti@2.7.0)
